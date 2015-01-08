@@ -1,0 +1,1 @@
+![dashboard explorer design UX](https://lh6.googleusercontent.com/-St8tJI0rlwM/VK4L65S3cSI/AAAAAAAAieY/4ilG0deF1FE/w552-h522-no/General%2Bdashboard%2B-%2B%23UxDesign%2B.png)
